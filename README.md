@@ -23,7 +23,7 @@ Read here on how to use it:
 https://github.com/EndeavourOS-Community-Editions/.github/blob/main/profile/README.md
 
 ++ changelog
-[june 22 20024]
+[june 22 2024]
 * changed from lightdm to sddm (as of lightdm do not show BSPWM session)
 * changed lxappearance to nwg-look
 
