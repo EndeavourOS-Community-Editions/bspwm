@@ -11,7 +11,6 @@ eos-lightdm-slick-theme
 eos-qogir-icons
 feh
 file-roller
-gtk-engine-murrine
 gvfs
 gvfs-afc
 gvfs-gphoto2
@@ -24,7 +23,6 @@ jq
 nwg-look
 mpv
 network-manager-applet
-nitrogen
 picom
 polkit-gnome
 polybar
