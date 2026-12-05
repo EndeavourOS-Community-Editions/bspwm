@@ -4,7 +4,7 @@
 # BSPWM Setup and Theme for EndeavourOS
 **BSPWM EndeavorOS Community Edition**
 
-## june 22 2024 added ISO install script to be used on welcome of current EndeavourOS isntaller:
+## june 22 2024 added ISO install script to be used on welcome of current EndeavourOS installer:
 
 https://raw.githubusercontent.com/EndeavourOS-Community-Editions/bspwm/main/setup_bspwm_isomode.bash
 
